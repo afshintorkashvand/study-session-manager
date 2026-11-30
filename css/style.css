@@ -1,0 +1,200 @@
+body {
+    font-family: Tahoma, sans-serif;
+    
+}
+* {
+    box-sizing: border-box;
+}
+
+.center {
+    width: 600px;
+    margin: 0 auto;
+    background-color: #e2e8e5;
+    color: #333;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 1.8rem;
+}
+
+h1 + p {
+    color: #6c757d;
+}
+
+#session-form,
+#filter-section {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px #0000000d;
+}
+
+#session-form h2,
+#filter-section h2 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-size: 0.9rem;
+    color: #000000;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#session-form input,
+#session-form select,
+#filter-section input,
+#filter-section select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d9d6;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+#session-form input:focus,
+#session-form select:focus,
+#filter-section input:focus,
+#filter-section select:focus {
+    border-color: #2c6e5c;
+    outline: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 0.95rem;
+}
+
+#submit-btn {
+    background-color: #2c6e5c;
+    color: white;
+}
+
+#submit-btn:hover {
+    background-color: #225847;
+}
+
+#cancel-btn {
+    background-color: #f1f3f5;
+    color: #333;
+    border: 1px solid #d1d9d6;
+}
+
+#cancel-btn:hover {
+    background-color: #e2e6ea;
+}
+
+.error-box {
+    background-color: #fce4e4;
+    color: #c0392b;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #f5c6cb;
+}
+
+.summary-box {
+    background-color: #dcebe4;
+    border-radius: 10px;
+    text-align: center;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.summary-box p {
+    font-weight: bold;
+    color: #2c6e5c;
+    font-size: 1rem;
+}
+
+.session-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    border: 1px solid #e9ecef;
+    border-radius: 10px;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.session-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.session-title {
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.session-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    padding: 3px 10px;
+    border-radius: 20px;
+    width: fit-content;
+}
+
+.session-badge.planned {
+    background-color: #e0e7ff;
+    color: #3730a3;
+}
+
+.session-badge.done {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.session-minutes {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.session-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.session-actions button {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+}
+
+.edit-btn {
+    background-color: #2c6e5c;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #225847;
+}
+
+.delete-btn {
+    background-color: #fce4e4;
+    color: #c0392b;
+}
+
+.delete-btn:hover {
+    background-color: #f8d7da;
+}
+
+.empty-state {
+    text-align: center;
+    color: #6c757d;
+    padding: 20px;
+    font-size: 0.95rem;
+}

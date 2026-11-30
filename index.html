@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جلسه‌های مطالعه</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="center">
+
+        <h1>جلسه‌های مطالعه</h1>
+        <p>ثبت، ویرایش و فیلتر جلسه‌ها</p>
+
+        <div id="storage-error-container"></div>
+
+        <form id="session-form">
+            <h2 id="form-title">افزودن جلسه</h2>
+
+            <label for="title">عنوان</label>
+            <input type="text" id="title" name="title">
+
+            <label for="minutes">دقیقه</label>
+            <input type="number" id="minutes" name="minutes">
+
+            <label for="status">وضعیت</label>
+            <select id="status" name="status">
+                <option value="planned">برنامه‌ریزی‌شده</option>
+                <option value="done">انجام‌شده</option>
+            </select>
+
+            <button type="submit" id="submit-btn">افزودن</button>
+            
+        </form>
+
+        <div id="filter-section">
+            <h2>فیلتر</h2>
+
+            <label for="search-q">جستجو در عنوان</label>
+            <input type="text" id="search-q" placeholder="مثلاً ریاضی">
+
+            <label for="filter-status">وضعیت</label>
+            <select id="filter-status">
+                <option value="all">همه</option>
+                <option value="planned">برنامه‌ریزی‌شده</option>
+                <option value="done">انجام‌شده</option>
+            </select>
+        </div>
+
+        <div id="app-output"></div>
+    </div>
+
+
+    <script type="module" src="js/script.js"></script>
+
+</body>
+
+</html>
