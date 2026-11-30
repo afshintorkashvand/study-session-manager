@@ -1,6 +1,6 @@
 
 
-function createEl(tag, className = "", text = "") {
+export function createEl(tag, className = "", text = "") {
     const el = document.createElement(tag)
     el.className = className
     el.textContent = text
@@ -10,7 +10,7 @@ function createEl(tag, className = "", text = "") {
 
 export function renderStorageError(container) {
     container.replaceChildren()
-    const box = createEl("div", error - box, 'داده‌های ذخیره‌شده نامعتبر بودند و پاک شدند')
+    const box = createEl("div", "error-box", 'داده‌های ذخیره‌شده نامعتبر بودند و پاک شدند')
     container.append(box)
 }
 
@@ -65,7 +65,7 @@ export function renderList (outputContainer, filteredSessions, totalSessionsCoun
         outputContainer.append(empty);
         return;
     }
-    
+
     filteredSessions.forEach(session => {
         outputContainer.append(createSessionRow(session));
     });
